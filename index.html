@@ -3,7 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Nishanth Thayumanavan, biomedical engineering student building healthcare technology: wearable EMG monitoring, patient-monitoring IoT and hospital software.">
+<meta name="description" content="Nishanth Thayumanavan, Biomedical engineering student building healthcare technology: wearable EMG monitoring, patient-monitoring IoT and hospital software.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nishanth Thayumanavan | Biomedical Engineering Portfolio">
+<meta property="og:description" content="Biomedical engineering student building healthcare technology: wearable EMG monitoring, patient-monitoring IoT and hospital software.">
+<meta property="og:url" content="https://nishanthbme10-wq.github.io/">
+<meta property="og:image" content="https://nishanthbme10-wq.github.io/img/portrait.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23e9f2fc'/><path d='M4 34h14l6-18 10 34 8-24 5 8h13' fill='none' stroke='%231f6feb' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/></svg>">
 <title>Nishanth Thayumanavan Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -366,6 +373,21 @@ section[id]{scroll-margin-top:56px}
 .res{display:flex;align-items:center;flex-wrap:wrap;gap:10px 0}
 @media (max-width:820px){.ch-grid{grid-template-columns:1fr}.ch{min-height:0}.open-to{margin-left:0;flex-basis:100%}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-grid>div:first-child>*,.id-card{animation:none}.pre{opacity:1;transform:none}.open i,.net .nn circle,.net .ring{animation:none}.topbar{transition:none}}
+.subh{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-dim);font-weight:500;margin:40px 0 0}
+.subh+.certs{margin-top:16px}
+.tl-body .vc{margin-top:4px}
+.vc{display:inline-block;margin-top:12px;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--trace);background:none;border:1px solid rgba(31,111,235,.4);border-radius:3px;padding:6px 10px;cursor:pointer;transition:background .15s,color .15s}
+.vc:hover{background:var(--trace);color:#fff}
+.badge .vc{align-self:flex-start;margin-top:8px}
+.lead-grid .vc{margin-top:14px}
+[hidden]{display:none!important}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(6,17,30,.88);display:flex;flex-direction:column;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.lb-bar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:calc(12px + env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) 12px max(16px,env(safe-area-inset-left,0px));color:#e6eef8;font-family:var(--mono);font-size:12px;letter-spacing:.06em}
+.lb-bar span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lb-bar button{flex:none;font:inherit;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:4px;padding:8px 14px;cursor:pointer}
+.lb-bar button:hover{background:rgba(255,255,255,.22)}
+.lb-body{flex:1;overflow:auto;display:flex;flex-direction:column;align-items:center;gap:16px;padding:4px max(16px,env(safe-area-inset-right,0px)) calc(24px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.lb-body img{display:block;width:100%;max-width:1100px;height:auto;background:#fff;border-radius:6px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
 footer{padding-block:28px;border-top:1px solid var(--line);font-family:var(--mono);font-size:12px;color:var(--ink-dim)}
 
 @media (max-width:820px){
@@ -415,6 +437,7 @@ footer{padding-block:28px;border-top:1px solid var(--line);font-family:var(--mon
         <p class="lede">I build <b>healthcare technology</b>: wearable EMG monitoring, patient-monitoring IoT and hospital software. Five hospital and biomedical internships, ten hackathons, and code that talks to real sensors.</p>
         <div class="cta">
           <a class="btn solid" href="#projects">See my projects</a>
+          <a class="btn" href="Nishanth_Thayumanavan_Resume.pdf" target="_blank" rel="noopener">Resume</a>
           <a class="btn" href="https://github.com/nishanthbme10-wq" target="_blank" rel="noopener">GitHub</a>
           <a class="btn" href="https://www.linkedin.com/in/nishanth-thayumanavan-b10b0a382/" target="_blank" rel="noopener">LinkedIn</a>
         </div>
@@ -610,6 +633,7 @@ footer{padding-block:28px;border-top:1px solid var(--line);font-family:var(--mon
           <p>One week of hands-on training on medical devices and a range of biomedical equipment.</p>
           
           <div class="dur" title="7 days"><i style="width:19%"></i><span>7 days</span></div>
+          <button type="button" class="vc" data-certs="img/certs/internship-kav.jpg" data-title="KAV Biomedical Equipment Training &amp; Education · internship certificate">View certificate</button>
         </div>
       </li>
       <li class="tl-i">
@@ -621,6 +645,7 @@ footer{padding-block:28px;border-top:1px solid var(--line);font-family:var(--mon
           <p>Observed CT scan imaging and studied how X-ray instruments work and how procedures run. Got exposure to physiotherapy and laboratory equipment.</p>
           <ul class="chips"><li>CT scan</li><li>X-ray</li><li>Ultrasound</li><li>IFT</li><li>Semi-auto analyzer</li></ul>
           <div class="dur" title="15 days"><i style="width:41%"></i><span>15 days</span></div>
+          <button type="button" class="vc" data-certs="img/certs/internship-kg-hospital.jpg" data-title="K.G. Hospital, Karur · internship certificate">View certificate</button>
         </div>
       </li>
       <li class="tl-i">
@@ -632,6 +657,7 @@ footer{padding-block:28px;border-top:1px solid var(--line);font-family:var(--mon
           <p>Fifteen days of hospital internship training.</p>
           
           <div class="dur" title="15 days"><i style="width:41%"></i><span>15 days</span></div>
+          <button type="button" class="vc" data-certs="img/certs/internship-mm-hospital.jpg" data-title="MM Hospital, Namakkal · internship certificate">View certificate</button>
         </div>
       </li>
       <li class="tl-i">
@@ -643,6 +669,7 @@ footer{padding-block:28px;border-top:1px solid var(--line);font-family:var(--mon
           <p>Five-day internship training. Recognised for willingness to learn and adapt.</p>
           
           <div class="dur" title="5 days"><i style="width:14%"></i><span>5 days</span></div>
+          <button type="button" class="vc" data-certs="img/certs/internship-spinos.jpg" data-title="Spinos Life Science and Research · internship certificate">View certificate</button>
         </div>
       </li>
       <li class="tl-i">
@@ -654,6 +681,7 @@ footer{padding-block:28px;border-top:1px solid var(--line);font-family:var(--mon
           <p>Hospital internship training. The certificate notes sincerity and hard work.</p>
           
           <div class="dur" title="22 days"><i style="width:60%"></i><span>22 days</span></div>
+          <button type="button" class="vc" data-certs="img/certs/internship-abc-hospital.jpg" data-title="ABC Hospital, Trichy · internship certificate">View certificate</button>
         </div>
       </li>
     </ol>
@@ -664,7 +692,10 @@ footer{padding-block:28px;border-top:1px solid var(--line);font-family:var(--mon
   <div class="wrap">
     <p class="eyebrow">Certifications</p>
     <h2>Learning outside the classroom</h2>
-    <ul class="certs"><li class="cert"><svg class="seal" viewBox="0 0 40 48" aria-hidden="true"><circle cx="20" cy="18" r="13"/><path d="M13 18l5 5 9-10"/><path d="M12 29l-4 16 12-6 12 6-4-16"/></svg><div><small>Infosys Springboard</small><h3>Software Engineering and Agile Software Development</h3><span>Mar 2026</span></div></li><li class="cert"><svg class="seal" viewBox="0 0 40 48" aria-hidden="true"><circle cx="20" cy="18" r="13"/><path d="M13 18l5 5 9-10"/><path d="M12 29l-4 16 12-6 12 6-4-16"/></svg><div><small>Infosys Springboard</small><h3>Introduction to NoSQL Databases</h3><span>Mar 2026</span></div></li><li class="cert"><svg class="seal" viewBox="0 0 40 48" aria-hidden="true"><circle cx="20" cy="18" r="13"/><path d="M13 18l5 5 9-10"/><path d="M12 29l-4 16 12-6 12 6-4-16"/></svg><div><small>Infosys Springboard</small><h3>Java for Beginners</h3><span>Jan 2026</span></div></li><li class="cert"><svg class="seal" viewBox="0 0 40 48" aria-hidden="true"><circle cx="20" cy="18" r="13"/><path d="M13 18l5 5 9-10"/><path d="M12 29l-4 16 12-6 12 6-4-16"/></svg><div><small>Tata · Forage</small><h3>Cybersecurity Analyst Job Simulation</h3><span>Jun 2026</span></div></li></ul>
+    <ul class="certs"><li class="cert"><svg class="seal" viewBox="0 0 40 48" aria-hidden="true"><circle cx="20" cy="18" r="13"/><path d="M13 18l5 5 9-10"/><path d="M12 29l-4 16 12-6 12 6-4-16"/></svg><div><small>Infosys Springboard</small><h3>Software Engineering and Agile Software Development</h3><span>Mar 2026</span><button type="button" class="vc" data-certs="img/certs/infosys-software-engineering.jpg" data-title="Software Engineering and Agile Software Development · Infosys Springboard">View certificate</button></div></li><li class="cert"><svg class="seal" viewBox="0 0 40 48" aria-hidden="true"><circle cx="20" cy="18" r="13"/><path d="M13 18l5 5 9-10"/><path d="M12 29l-4 16 12-6 12 6-4-16"/></svg><div><small>Infosys Springboard</small><h3>Introduction to NoSQL Databases</h3><span>Mar 2026</span><button type="button" class="vc" data-certs="img/certs/infosys-nosql.jpg" data-title="Introduction to NoSQL Databases · Infosys Springboard">View certificate</button></div></li><li class="cert"><svg class="seal" viewBox="0 0 40 48" aria-hidden="true"><circle cx="20" cy="18" r="13"/><path d="M13 18l5 5 9-10"/><path d="M12 29l-4 16 12-6 12 6-4-16"/></svg><div><small>Infosys Springboard</small><h3>Java for Beginners</h3><span>Jan 2026</span><button type="button" class="vc" data-certs="img/certs/infosys-java.jpg" data-title="Java for Beginners · Infosys Springboard">View certificate</button></div></li><li class="cert"><svg class="seal" viewBox="0 0 40 48" aria-hidden="true"><circle cx="20" cy="18" r="13"/><path d="M13 18l5 5 9-10"/><path d="M12 29l-4 16 12-6 12 6-4-16"/></svg><div><small>Tata · Forage</small><h3>Cybersecurity Analyst Job Simulation</h3><span>Jun 2026</span><button type="button" class="vc" data-certs="img/certs/tata-forage-cybersecurity.jpg" data-title="Cybersecurity Analyst Job Simulation · Tata / Forage">View certificate</button></div></li></ul>
+    <h3 class="subh">Also participated in</h3>
+    <ul class="certs"><li class="cert"><svg class="seal" viewBox="0 0 40 48" aria-hidden="true"><circle cx="20" cy="18" r="13"/><path d="M13 18l5 5 9-10"/><path d="M12 29l-4 16 12-6 12 6-4-16"/></svg><div><small>Tata Group · Unstop</small><h3>Tata Crucible Campus Quiz 2025</h3><span>Certificate of participation</span><button type="button" class="vc" data-certs="img/certs/tata-crucible-quiz.jpg" data-title="Tata Crucible Campus Quiz 2025">View certificate</button></div></li><li class="cert"><svg class="seal" viewBox="0 0 40 48" aria-hidden="true"><circle cx="20" cy="18" r="13"/><path d="M13 18l5 5 9-10"/><path d="M12 29l-4 16 12-6 12 6-4-16"/></svg><div><small>ICAT</small><h3>Internship Common Aptitude Test</h3><span>Mar 2026 · certificate of participation</span><button type="button" class="vc" data-certs="img/certs/icat-aptitude-test.jpg" data-title="Internship Common Aptitude Test">View certificate</button></div></li><li class="cert"><svg class="seal" viewBox="0 0 40 48" aria-hidden="true"><circle cx="20" cy="18" r="13"/><path d="M13 18l5 5 9-10"/><path d="M12 29l-4 16 12-6 12 6-4-16"/></svg><div><small>GUVI</small><h3>Webinar: From Beginner to Data Scientist</h3><span>Jun 2026 · certificate of participation</span><button type="button" class="vc" data-certs="img/certs/guvi-webinar.jpg" data-title="Webinar: From Beginner to Data Scientist">View certificate</button></div></li></ul>
+
   </div>
 </section>
 
@@ -672,7 +703,7 @@ footer{padding-block:28px;border-top:1px solid var(--line);font-family:var(--mon
   <div class="wrap">
     <p class="eyebrow">Hackathons and events</p>
     <h2>Ten hackathons and innovation events</h2>
-    <ul class="wall"><li class="badge"><small>International level</small><h3>Hackathon 360° – 3.0</h3><p class="built"><b>Built</b>Patient monitoring system</p><span>E-Clearnix</span></li><li class="badge"><small>National level</small><h3>National Level Hackathon</h3><span>Shivalik College of Engineering, Dehradun</span></li><li class="badge"><small>Hackathon</small><h3>Genathon 3.0</h3><p class="built"><b>Built</b>Healthcare problem solving</p><span>TantraFiesta'25 · IIIT Nagpur</span></li><li class="badge"><small>Hackathon</small><h3>AAVISHKAR'26</h3><p class="built"><b>Built</b>Tuberculosis monitoring</p><span>SRM Institute of Science and Technology</span></li><li class="badge"><small>Buildathon</small><h3>India AI Impact Buildathon</h3><p class="built"><b>Built</b>Healthcare solution</p><span>HCL GUVI</span></li><li class="badge"><small>Stage 1 · Ideation</small><h3>Project Viksit Bharat 2026</h3><p class="built"><b>Built</b>Web-based healthcare solution</p><span>Frontend Arena</span></li><li class="badge"><small>Hackathon</small><h3>StartupX Hackathon 2026</h3><span>Gamnexis</span></li><li class="badge"><small>Hackathon</small><h3>HackACE 2026</h3><span>Participation</span></li><li class="badge"><small>National-level expo</small><h3>Majestronicz 4.0</h3><p class="built"><b>Built</b>BloodLink AI</p><span>Science Expo · Majestronicz</span></li><li class="badge"><small>Project-a-thon</small><h3>ReelCode Project-A-Thons</h3><p class="built"><b>Built</b>Online patient monitoring web system</p><span>August 2025 · ReelCode</span></li></ul>
+    <ul class="wall"><li class="badge"><small>International level</small><h3>Hackathon 360° – 3.0</h3><p class="built"><b>Built</b>Patient monitoring system</p><span>E-Clearnix</span><button type="button" class="vc" data-certs="img/certs/hackathon360-round1.jpg,img/certs/hackathon360-feb.jpg" data-title="International Level Hackathon 360° – 3.0 · KPRIET and ECLearnix">View certificate</button></li><li class="badge"><small>National level</small><h3>National Level Hackathon</h3><span>Shivalik College of Engineering, Dehradun</span><button type="button" class="vc" data-certs="img/certs/shivalik-national.jpg" data-title="National Level Hackathon · Shivalik College of Engineering">View certificate</button></li><li class="badge"><small>Hackathon</small><h3>Genathon 3.0</h3><p class="built"><b>Built</b>Healthcare problem solving</p><span>TantraFiesta'25 · IIIT Nagpur</span><button type="button" class="vc" data-certs="img/certs/genathon-iiit-nagpur.jpg" data-title="Genathon 3.0 · TantraFiesta'25, IIIT Nagpur">View certificate</button></li><li class="badge"><small>Hackathon</small><h3>AAVISHKAR'26</h3><p class="built"><b>Built</b>Tuberculosis monitoring</p><span>SRM Institute of Science and Technology</span><button type="button" class="vc" data-certs="img/certs/aavishkar-srm.jpg" data-title="AAVISHKAR'26 · SRM Institute of Science and Technology">View certificate</button></li><li class="badge"><small>Buildathon</small><h3>India AI Impact Buildathon</h3><p class="built"><b>Built</b>Healthcare solution</p><span>HCL GUVI</span><button type="button" class="vc" data-certs="img/certs/guvi-buildathon.jpg" data-title="India AI Impact Buildathon · HCL GUVI">View certificate</button></li><li class="badge"><small>Stage 1 · Ideation</small><h3>Project Viksit Bharat 2026</h3><p class="built"><b>Built</b>Web-based healthcare solution</p><span>Frontend Arena</span><button type="button" class="vc" data-certs="img/certs/viksit-bharat.jpg" data-title="Project Viksit Bharat 2026, Stage 1 · Frontend Arena">View certificate</button></li><li class="badge"><small>Hackathon</small><h3>StartupX Hackathon 2026</h3><span>Gamnexis</span><button type="button" class="vc" data-certs="img/certs/startupx-gamnexis.jpg" data-title="StartupX Hackathon 2026 · Gamnexis">View certificate</button></li><li class="badge"><small>International hackathon</small><h3>HackACE 2026</h3><span>KPR Institute of Engineering and Technology, Coimbatore</span><button type="button" class="vc" data-certs="img/certs/hackace-2026.jpg" data-title="HackACE 2026 · KPR Institute of Engineering and Technology">View certificate</button></li><li class="badge"><small>National-level expo</small><h3>Majestronicz 4.0</h3><p class="built"><b>Built</b>BloodLink AI</p><span>Science Expo · Majestronicz</span><button type="button" class="vc" data-certs="img/certs/majestronicz.jpg" data-title="Majestronicz 4.0 National-Level Science Expo 2026">View certificate</button></li><li class="badge"><small>Project-a-thon</small><h3>ReelCode Project-A-Thons</h3><p class="built"><b>Built</b>Online patient monitoring web system</p><span>August 2025 · ReelCode</span><button type="button" class="vc" data-certs="img/certs/reelcode.jpg" data-title="ReelCode Project-A-Thons, August 2025">View certificate</button></li></ul>
   </div>
 </section>
 
@@ -681,7 +712,7 @@ footer{padding-block:28px;border-top:1px solid var(--line);font-family:var(--mon
     <p class="eyebrow">Leadership</p>
     <h2>Organising people as well as circuits</h2>
     <div class="lead-grid">
-      <article><small>V.S.B. Engineering College</small><h3>Student Coordinator, Literature Club</h3><p>Recognised for coordinating and organising Literature Club activities. Also built the club's website.</p></article>
+      <article><small>V.S.B. Engineering College</small><h3>Student Coordinator, Literature Club</h3><p>Recognised for coordinating and organising Literature Club activities. Also built the club's website.</p><button type="button" class="vc" data-certs="img/certs/literature-club-coordination.jpg" data-title="Certificate for Co-ordination · V.S.B. Engineering College">View certificate</button></article>
       <article><small>Cultures / Vibrence</small><h3>Student Event Organizer</h3><p>Supported college-wide event coordination, team collaboration and student activities.</p></article>
     </div>
   </div>
@@ -720,6 +751,11 @@ footer{padding-block:28px;border-top:1px solid var(--line);font-family:var(--mon
 </section>
 
 <footer><div class="wrap">Nishanth Thayumanavan · B.E. Biomedical Engineering · V.S.B. Engineering College, Karur · 2024–2028</div></footer>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Certificate viewer">
+  <div class="lb-bar"><span id="lb-t"></span><button type="button" id="lb-x">Close ✕</button></div>
+  <div class="lb-body" id="lb-b"></div>
+</div>
 
 <script>
 (function(){
@@ -915,6 +951,20 @@ footer{padding-block:28px;border-top:1px solid var(--line);font-family:var(--mon
     cells.forEach(paint);
     if(!reduce)setInterval(function(){for(var k=0;k<5;k++)paint(cells[Math.floor(Math.random()*cells.length)])},500);
   }
+})();
+
+(function(){
+  var lb=document.getElementById('lb'),body=document.getElementById('lb-b'),ttl=document.getElementById('lb-t'),x=document.getElementById('lb-x'),last=null;
+  function open(btn){
+    last=btn;body.innerHTML='';ttl.textContent=btn.getAttribute('data-title')||'Certificate';
+    btn.getAttribute('data-certs').split(',').forEach(function(src){var im=document.createElement('img');im.src=src;im.alt=ttl.textContent;body.appendChild(im)});
+    lb.hidden=false;document.body.style.overflow='hidden';body.scrollTop=0;x.focus();
+  }
+  function close(){lb.hidden=true;body.innerHTML='';document.body.style.overflow='';if(last)last.focus()}
+  document.querySelectorAll('.vc').forEach(function(b){b.addEventListener('click',function(){open(b)})});
+  x.addEventListener('click',close);
+  lb.addEventListener('click',function(e){if(e.target===lb||e.target===body)close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!lb.hidden)close()});
 })();
 </script>
 </body>
